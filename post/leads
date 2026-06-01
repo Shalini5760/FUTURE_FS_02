@@ -1,0 +1,10 @@
+{
+  "name": "John Doe",
+  "email": "john@gmail.com",
+  "phone": "9876543210",
+  "company": "Google",
+  "status": "New",
+  "source": "LinkedIn",
+  "notes": "Interested in redesign",
+  "followUpDate": "2026-06-10"
+}
