@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CRM Lead Management System
 
 A full-stack CRM SaaS application built using:
@@ -82,3 +83,6 @@ Backend:
 
 Database:
 - MongoDB Atlas
+=======
+# FUTURE_FS_02
+>>>>>>> e2b0f4dea1d68ecbcce3820ad43c3b2f380dcd59
